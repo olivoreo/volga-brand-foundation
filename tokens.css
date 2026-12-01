@@ -1,4 +1,4 @@
-/* MAU Volga Brand Foundation — color and typography tokens, v2.2.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.3.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
@@ -17,13 +17,15 @@
 
   /* Interaction palette — colors only */
   --volga-primary-hover-alt: #2348AD;
-  --volga-link-hover: #1D355F;
-  --volga-link-visited: #1D355F;
+  --volga-link: #1D4ED8;
+  --volga-link-hover: #1A3FA3;
+  --volga-link-visited: #5243C2;
   --volga-link-on-dark-hover: #B2BFD3;
   --volga-link-on-blue-hover: #E3EFFF;
 
   /* Semantic states */
-  --volga-success: #167447;
+  --volga-success: #15803D;
+  --volga-success-accent: #1DA45C;
   --volga-success-bg: #EAF7EF;
   --volga-error: #B42318;
   --volga-error-bg: #FFF0EE;
@@ -41,7 +43,7 @@
   --volga-weight-bold: 700;
   --volga-heading-case: uppercase; /* Display heading */
 
-  /* Desktop typography; 1rem = 16 CSS px at the default root size */
+  /* Desktop editorial/landing typography; 1rem = 16 CSS px at the default root size */
   --volga-h1: 3.5rem;
   --volga-h2: 2.5rem;
   --volga-h3: 1.5rem;
@@ -54,7 +56,7 @@
   --volga-input-font: 1rem;
   --volga-label-font: 1rem;
 
-  /* Typographic rhythm */
+  /* Editorial typographic rhythm */
   --volga-h1-line: 1.15;
   --volga-h2-line: 1.20;
   --volga-h3-line: 1.26;
@@ -68,6 +70,24 @@
   --volga-label-line: 1.40;
   --volga-h1-tracking: -0.01em;
   --volga-heading-tracking: 0;
+
+  /* Web UI / application interface typography scale (Involve only, v2.3.0) */
+  --volga-ui-page-title: 1.375rem;    /* 22px desktop */
+  --volga-ui-section-title: 1.125rem; /* 18px desktop */
+  --volga-ui-title: .9375rem;         /* 15px */
+  --volga-ui-body: .875rem;           /* 14px */
+  --volga-ui-input: .875rem;          /* 14px */
+  --volga-ui-caption: .75rem;         /* 12px */
+  --volga-ui-micro: .6875rem;         /* 11px */
+
+  /* Web UI typographic rhythm */
+  --volga-ui-page-title-line: 1.28;
+  --volga-ui-section-title-line: 1.35;
+  --volga-ui-title-line: 1.35;
+  --volga-ui-body-line: 1.45;
+  --volga-ui-input-line: 1.45;
+  --volga-ui-caption-line: 1.35;
+  --volga-ui-micro-line: 1.20;
 }
 
 @media (min-width: 768px) and (max-width: 1199px) {
@@ -79,6 +99,8 @@
     --volga-lead: 1.25rem;
     --volga-body: 1.0625rem;
     --volga-reading: 1rem;
+    --volga-ui-page-title: 1.25rem;    /* 20px tablet */
+    --volga-ui-section-title: 1.0625rem; /* 17px tablet */
   }
 }
 @media (max-width: 767px) {
@@ -90,6 +112,8 @@
     --volga-lead: 1.1875rem;
     --volga-body: 1.0625rem;
     --volga-reading: 1rem;
+    --volga-ui-page-title: 1.1875rem;  /* 19px mobile */
+    --volga-ui-section-title: 1rem;    /* 16px mobile */
   }
 }
 @media (max-width: 359px) {
@@ -115,11 +139,13 @@
   --volga-on-primary: #0B1634;
   --volga-on-dark: #FFFFFF;
   --volga-primary-hover-alt: #BCD4F6;
-  --volga-link-hover: #BCD4F6;
-  --volga-link-visited: #BCD4F6;
+  --volga-link: #6CA8FF;
+  --volga-link-hover: #96C4FF;
+  --volga-link-visited: #B0A3FF;
   --volga-link-on-dark-hover: #BCD4F6;
   --volga-link-on-blue-hover: #1D355F;
-  --volga-success: #83DDAE;
+  --volga-success: #3DD68C;
+  --volga-success-accent: #3DD68C;
   --volga-success-bg: #153D31;
   --volga-error: #FFABA5;
   --volga-error-bg: #4A242A;
