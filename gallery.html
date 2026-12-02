@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
-<title>МАУ «Волга» — Brand Foundation 2.3.0 · Палитра, типографика и веб-интерфейсы</title>
+<title>МАУ «Волга» — Brand Foundation 2.4.0 · Палитра, типографика и веб-интерфейсы</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -9,7 +9,7 @@
 @font-face{font-family:'Involve';src:local('Involve Bold'),url('https://cdn.jsdelivr.net/gh/StefanPeev/Involve@main/fonts/TTF/Involve-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 </style>
 <style id="brand-tokens">
-/* MAU Volga Brand Foundation — color and typography tokens, v2.3.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.4.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
@@ -82,10 +82,12 @@
   --volga-h1-tracking: -0.01em;
   --volga-heading-tracking: 0;
 
-  /* Web UI / application interface typography scale (Involve only, v2.3.0) */
+  /* Web UI / application interface typography scale (Involve only, v2.4.0) */
+  --volga-filter-bg: color-mix(in srgb, var(--volga-primary-soft) 45%, var(--volga-surface));
+  --volga-ai-border-gradient: linear-gradient(105deg, #6CA8FF 0%, #A18BFF 50%, #43CFAF 100%);
   --volga-ui-page-title: 1.375rem;
   --volga-ui-section-title: 1.125rem;
-  --volga-ui-title: .9375rem;
+  --volga-ui-title: 1rem;
   --volga-ui-body: .875rem;
   --volga-ui-input: .875rem;
   --volga-ui-caption: .75rem;
@@ -125,6 +127,7 @@
     --volga-reading: 1rem;
     --volga-ui-page-title: 1.1875rem;
     --volga-ui-section-title: 1rem;
+    --volga-ui-title: .9375rem;
   }
 }
 @media (max-width: 359px) {
@@ -144,6 +147,8 @@
   --volga-primary: #81ABF5;
   --volga-primary-soft: #1D355F;
   --volga-divider: #3D4C67;
+  --volga-filter-bg: color-mix(in srgb, var(--volga-primary-soft) 45%, var(--volga-surface));
+  --volga-ai-border-gradient: linear-gradient(105deg, #7AB6FF 0%, #B8A9FF 50%, #5CE0B8 100%);
   --volga-control-border: #8CA0BC;
   --volga-text-on-dark-muted: #B2BFD3;
   --volga-on-primary: #0B1634;
@@ -206,7 +211,7 @@ body{margin:0;background:var(--volga-bg);color:var(--volga-text);font-family:var
 .g-toggle{border:1px solid var(--volga-divider);background:var(--volga-surface);border-radius:8px;padding:8px 12px;font:500 13px var(--volga-font-text);color:var(--volga-primary);cursor:pointer}
 .g-toggle:focus-visible{outline:1px solid var(--volga-primary);outline-offset:2px}
 .g-type-stage{width:100%;transition:width .2s ease}
-.g-type-stage.mobile{width:min(100%,390px);--volga-h1:2rem;--volga-h2:1.625rem;--volga-h3:1.25rem;--volga-h4:1.125rem;--volga-lead:1.1875rem;--volga-body:1.0625rem;--volga-reading:1rem;--volga-ui-page-title:1.1875rem;--volga-ui-section-title:1rem}
+.g-type-stage.mobile{width:min(100%,390px);--volga-h1:2rem;--volga-h2:1.625rem;--volga-h3:1.25rem;--volga-h4:1.125rem;--volga-lead:1.1875rem;--volga-body:1.0625rem;--volga-reading:1rem;--volga-ui-page-title:1.1875rem;--volga-ui-section-title:1rem;--volga-ui-title:.9375rem}
 .g-type-row{display:grid;grid-template-columns:210px minmax(0,1fr);gap:24px;align-items:center;border-top:1px solid var(--volga-divider);padding:18px 0}
 .g-type-row:first-child{border-top:0}
 .g-type-key b{display:block;color:var(--volga-heading);font-size:13px}
@@ -281,7 +286,7 @@ body{margin:0;background:var(--volga-bg);color:var(--volga-text);font-family:var
 .g-demo-standalone{border:1px solid var(--volga-control-border);border-radius:10px;background:transparent;padding:9px 12px;color:var(--volga-text);font:400 var(--volga-ui-input)/var(--volga-ui-input-line) var(--volga-font-text);width:100%}
 .g-demo-standalone:focus{outline:none;border-color:var(--volga-primary)}
 .g-demo-bubble{padding:10px 12px;border-radius:12px;border:1px solid var(--volga-divider);background:var(--volga-bg);display:grid;gap:4px}
-.g-demo-bubble--out{background:var(--volga-primary-soft);border-color:color-mix(in srgb,var(--volga-primary) 24%,var(--volga-divider))}
+.g-demo-bubble--out{border:1px solid transparent;background:linear-gradient(var(--volga-primary-soft),var(--volga-primary-soft)) padding-box,var(--volga-ai-border-gradient) border-box}
 .g-demo-bubble-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .g-demo-popover{padding:6px;border:1px solid var(--volga-divider);border-radius:10px;background:var(--volga-surface);display:grid;gap:4px;max-width:220px;box-shadow:0 8px 24px rgba(11,22,52,.12)}
 .g-demo-popover span{padding:7px 10px;border-radius:7px;font:500 14px/1.3 var(--volga-font-text);color:var(--volga-text)}
@@ -339,18 +344,18 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
   </div>
 
   <div class="g-tab-panel g-tab-panel--ui" data-tab-panel="webui" hidden>
-    <section class="g-intro g-intro--ui"><div><span class="g-kicker">Веб-интерфейсы и приложения · v2.3.0</span><h1>Единая айдентика для админ-панели, чатов и VK Mini App</h1></div><p>Рабочие интерфейсы используют ту же цветовую палитру МАУ «Волга», но работают исключительно со шрифтом <b>Involve</b> (без Unbounded и CAPS), компактной UI-шкалой <code>--volga-ui-*</code> и нормализованными вертикальными метриками.</p></section>
+    <section class="g-intro g-intro--ui"><div><span class="g-kicker">Веб-интерфейсы и приложения · v2.4.0</span><h1>Единая айдентика для админ-панели, чатов и VK Mini App</h1></div><p>Рабочие интерфейсы используют ту же цветовую палитру МАУ «Волга», но работают исключительно со шрифтом <b>Involve</b> (без Unbounded и CAPS), компактной UI-шкалой <code>--volga-ui-*</code> и стандартными встроенными метриками шрифта.</p></section>
 
-    <section class="g-section"><div class="g-section-head"><h2>01. Интерфейсная шкала (Involve only)</h2><p>Чёткая ступенчатая градация: 22/20/19 → 18/17/16 → 15 → 14 → 12 → 11 px. Размер поля ввода (14 px) совпадает с основным текстом сообщений и таблиц.</p></div>
+    <section class="g-section"><div class="g-section-head"><h2>01. Интерфейсная шкала (Involve only)</h2><p>Чёткая ступенчатая градация: 22/20/19 → 18/17/16 → 16/16/15 → 14 → 12 → 11 px. Основной текст и поля ввода — 14 px; служебные строки (`имя + дата` в пузыре, `превью · время` в списке) и приписки — 12 px.</p></div>
       <div class="g-type">
         <div class="g-type-toolbar"><b>Шкала `--volga-ui-*`</b><button class="g-toggle" data-toggle-stage="ui-type-stage" type="button" aria-pressed="false">Показать мобильные размеры</button></div>
         <div class="g-type-stage" id="ui-type-stage">
           <div class="g-type-row"><div class="g-type-key"><b>Page Title</b><small><code>--volga-ui-page-title</code> · 22 / 20 / 19 px · Bold 700</small></div><p class="g-type-text ui-page-title">Чаты и заявки из Tilda</p></div>
           <div class="g-type-row"><div class="g-type-key"><b>Section / Modal Title</b><small><code>--volga-ui-section-title</code> · 18 / 17 / 16 px · Bold 700</small></div><p class="g-type-text ui-section-title">Закрыть обращение?</p></div>
-          <div class="g-type-row"><div class="g-type-key"><b>Panel / Item Title</b><small><code>--volga-ui-title</code> · 15 px · Bold 700</small></div><p class="g-type-text ui-title">Анна Соколова · Поддержка VK</p></div>
-          <div class="g-type-row"><div class="g-type-key"><b>UI Body</b><small><code>--volga-ui-body</code> · 14 px · Regular 400</small></div><p class="g-type-text ui-body">Здравствуйте! Подскажите, пожалуйста, как подать заявку на аренду зала в выходные?</p></div>
+          <div class="g-type-row"><div class="g-type-key"><b>Panel / Item Title</b><small><code>--volga-ui-title</code> · 16 / 16 / 15 px · Bold 700</small></div><p class="g-type-text ui-title">Анна Соколова · Поддержка VK</p></div>
+          <div class="g-type-row"><div class="g-type-key"><b>UI Body</b><small><code>--volga-ui-body</code> · 14 px · Regular 400 / Bold 700</small></div><p class="g-type-text ui-body">Здравствуйте! Подскажите, пожалуйста, как подать заявку на аренду зала в выходные?</p></div>
           <div class="g-type-row"><div class="g-type-key"><b>UI Input</b><small><code>--volga-ui-input</code> · 14 px · Regular 400 (равно UI Body)</small></div><p class="g-type-text ui-input">Написать сообщение... (одинаковая плотность на desktop и mobile)</p></div>
-          <div class="g-type-row"><div class="g-type-key"><b>Sender / Caption</b><small><code>--volga-ui-caption</code> · 12 px · Bold 700 / Regular 400</small></div><p class="g-type-text"><span class="ui-sender">Оператор (Анна)</span> <span class="ui-caption" style="margin-left:8px">01.12 17:15 · Отправлено</span></p></div>
+          <div class="g-type-row"><div class="g-type-key"><b>Sender &amp; Caption</b><small><code>--volga-ui-caption</code> · 12 px · Bold 700 / Regular 400</small></div><p class="g-type-text"><span class="ui-sender">Анна</span> <span class="ui-caption" style="margin-left:8px">01.12 17:15 · Отправлено</span></p></div>
           <div class="g-type-row"><div class="g-type-key"><b>Micro / Counter</b><small><code>--volga-ui-micro</code> · 11 px · Semibold/Bold</small></div><p class="g-type-text ui-micro">38м · 12+</p></div>
         </div>
       </div>
@@ -424,7 +429,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
     </section>
   </div>
 
-  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.3.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
+  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.4.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
 </main>
 <script>
 (function(){
