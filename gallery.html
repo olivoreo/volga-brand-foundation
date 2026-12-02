@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
-<title>МАУ «Волга» — Brand Foundation 2.4.0 · Палитра, типографика и веб-интерфейсы</title>
+<title>МАУ «Волга» — Brand Foundation 2.5.0 · Палитра, типографика и веб-интерфейсы</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -9,13 +9,14 @@
 @font-face{font-family:'Involve';src:local('Involve Bold'),url('https://cdn.jsdelivr.net/gh/StefanPeev/Involve@main/fonts/TTF/Involve-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 </style>
 <style id="brand-tokens">
-/* MAU Volga Brand Foundation — color and typography tokens, v2.4.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.5.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
   --volga-bg: #FCFDFF;
   --volga-surface: #FFFFFF;
   --volga-heading: #0B1634;
+  --volga-display-heading: #2954C7;
   --volga-text: #1E2537;
   --volga-text-secondary: #3D4C67;
   --volga-primary: #2954C7;
@@ -142,6 +143,7 @@
   --volga-bg: #0B1634;
   --volga-surface: #1E2537;
   --volga-heading: #FFFFFF;
+  --volga-display-heading: #81ABF5;
   --volga-text: #F2F5FC;
   --volga-text-secondary: #B2BFD3;
   --volga-primary: #81ABF5;
@@ -177,13 +179,13 @@ body{margin:0;background:var(--volga-bg);color:var(--volga-text);font-family:var
 .g-id{font:500 13px var(--volga-font-text);color:var(--volga-text-secondary)}
 .g-intro{padding:56px 0 48px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:end}
 .g-kicker{font:700 12px var(--volga-font-text);letter-spacing:.11em;color:var(--volga-primary);text-transform:uppercase}
-.g-intro h1{font:700 clamp(35px,4.4vw,62px)/1.12 var(--volga-font-headings);color:var(--volga-heading);text-transform:uppercase;letter-spacing:-.01em;margin:14px 0 0;overflow-wrap:anywhere}
-.g-intro--ui h1{font-family:var(--volga-font-ui-heading);text-transform:none;font-size:clamp(26px,3.2vw,36px);line-height:1.22;letter-spacing:0}
+.g-intro h1{font:700 clamp(35px,4.4vw,62px)/1.12 var(--volga-font-headings);color:var(--volga-display-heading);text-transform:uppercase;letter-spacing:-.01em;margin:14px 0 0;overflow-wrap:anywhere}
+.g-intro--ui h1{font-family:var(--volga-font-ui-heading);color:var(--volga-heading);text-transform:none;font-size:clamp(26px,3.2vw,36px);line-height:1.22;letter-spacing:0}
 .g-intro p{font:400 17px/1.6 var(--volga-font-text);max-width:44ch;color:var(--volga-text-secondary);margin:0}
 .g-section{border-top:1px solid var(--volga-divider);padding:30px 0 48px}
 .g-section-head{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;margin-bottom:24px}
-.g-section-head h2{font:700 clamp(22px,2.2vw,30px)/1.3 var(--volga-font-headings);color:var(--volga-heading);text-transform:uppercase;margin:0}
-.g-tab-panel--ui .g-section-head h2{font-family:var(--volga-font-ui-heading);text-transform:none;font-size:var(--volga-ui-page-title);line-height:var(--volga-ui-page-title-line)}
+.g-section-head h2{font:700 clamp(22px,2.2vw,30px)/1.3 var(--volga-font-headings);color:var(--volga-display-heading);text-transform:uppercase;margin:0}
+.g-tab-panel--ui .g-section-head h2{font-family:var(--volga-font-ui-heading);color:var(--volga-heading);text-transform:none;font-size:var(--volga-ui-page-title);line-height:var(--volga-ui-page-title-line)}
 .g-section-head p{margin:0;color:var(--volga-text-secondary);font-size:14px;line-height:1.5}
 .g-tab-panel[hidden]{display:none}
 .swatch-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
@@ -218,11 +220,11 @@ body{margin:0;background:var(--volga-bg);color:var(--volga-text);font-family:var
 .g-type-key small{color:var(--volga-text-secondary);font-size:12px;display:block;margin-top:4px}
 .g-type-text{margin:0;overflow-wrap:anywhere}
 .g-type-stage.mobile .g-type-row{grid-template-columns:1fr;gap:8px}
-.type-h{font-family:var(--volga-font-headings);font-weight:700;text-transform:var(--volga-heading-case);color:var(--volga-heading)}
+.type-h{font-family:var(--volga-font-headings);font-weight:700;text-transform:var(--volga-heading-case);color:var(--volga-display-heading)}
 .type-h1{font-size:var(--volga-h1);line-height:var(--volga-h1-line);letter-spacing:var(--volga-h1-tracking)}
 .type-h2{font-size:var(--volga-h2);line-height:var(--volga-h2-line)}
-.type-h3{font-family:var(--volga-font-ui-heading);text-transform:var(--volga-ui-heading-case);font-size:var(--volga-h3);line-height:var(--volga-h3-line)}
-.type-h4{font-family:var(--volga-font-ui-heading);text-transform:var(--volga-ui-heading-case);font-size:var(--volga-h4);line-height:var(--volga-h4-line)}
+.type-h3{font-family:var(--volga-font-ui-heading);color:var(--volga-heading);text-transform:var(--volga-ui-heading-case);font-size:var(--volga-h3);line-height:var(--volga-h3-line)}
+.type-h4{font-family:var(--volga-font-ui-heading);color:var(--volga-heading);text-transform:var(--volga-ui-heading-case);font-size:var(--volga-h4);line-height:var(--volga-h4-line)}
 .type-lead{font:500 var(--volga-lead)/var(--volga-lead-line) var(--volga-font-text)}
 .type-body{font:400 var(--volga-body)/var(--volga-body-line) var(--volga-font-text)}
 .type-reading{font:400 var(--volga-reading)/var(--volga-reading-line) var(--volga-font-text)}
@@ -310,7 +312,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
   <header class="g-top">
     <div>
       <span class="g-logo">ВОЛГА / BRAND</span>
-      <span class="g-id" style="margin-left:10px">v2.3.0</span>
+      <span class="g-id" style="margin-left:10px">v2.5.0</span>
     </div>
     <div class="g-head-controls">
       <div class="g-switch" role="tablist" aria-label="Раздел справочника">
@@ -333,8 +335,8 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
     <section class="g-section"><div class="g-section-head"><h2>02. Сочетания</h2><p>Одинаковые шрифты и цвета на различных поверхностях. Иллюстративная композиция, не шаблон секции.</p></div>
       <div class="g-row"><div class="g-surface"><h3>Творчество начинается здесь</h3><p>Нейтральная поверхность, читаемый заголовок, основной текст и спокойная иерархия.</p><small>Поверхность · заголовок · основной текст</small></div><div class="g-surface soft"><h3>Время создавать новое</h3><p>Приглушённый акцентный фон подходит для аккуратного фирменного акцента.</p><small>Мягкий акцент · основной текст</small></div><div class="g-surface dark"><h3>Открывай возможности</h3><p>Контрастная версия с белым текстом, без дополнительных акцентных цветов.</p><small>Контрастная поверхность · светлый текст</small></div><div class="g-surface blue"><h3>Будущее создаём вместе</h3><p>Насыщенный фирменный синий уместен точечно, а не повсеместно.</p><small>Фирменный акцент · контрастный текст</small></div></div>
     </section>
-    <section class="g-section" id="type"><div class="g-section-head"><h2>03. Типографика лендингов</h2><p>H1–H2 по умолчанию — Unbounded Bold CAPS. H3–H4 — Involve Bold. Для плотных админок и Mini App используется отдельная шкала на вкладке «Веб-интерфейсы».</p></div>
-      <div class="g-type"><div class="g-type-toolbar"><b>Редакционная шкала</b><button class="g-toggle" data-toggle-stage="type-stage" type="button" aria-pressed="false">Показать мобильные размеры</button></div><div class="g-type-stage" id="type-stage"><div class="g-type-row"><div class="g-type-key"><b>H1</b><small>Unbounded Bold · 700 · CAPS</small></div><p class="g-type-text type-h type-h1">Пространство идей</p></div><div class="g-type-row"><div class="g-type-key"><b>H2</b><small>Unbounded Bold · 700 · CAPS</small></div><p class="g-type-text type-h type-h2">Ближайшие события</p></div><div class="g-type-row"><div class="g-type-key"><b>H3</b><small>Involve Bold · 700 · обычный регистр</small></div><p class="g-type-text type-h type-h3">Открывай новое</p></div><div class="g-type-row"><div class="g-type-key"><b>H4</b><small>Involve Bold · 700 · обычный регистр</small></div><p class="g-type-text type-h type-h4">Творческие проекты</p></div><div class="g-type-row"><div class="g-type-key"><b>Lead</b><small>Involve Medium · 500</small></div><p class="g-type-text type-lead">Место, где идеи получают поддержку и становятся реальностью.</p></div><div class="g-type-row"><div class="g-type-key"><b>Body</b><small>Involve Regular · 400</small></div><p class="g-type-text type-body">Мы объединяем творческих людей и помогаем находить новые возможности для развития.</p></div><div class="g-type-row"><div class="g-type-key"><b>Reading</b><small>Involve Regular · 400</small></div><p class="g-type-text type-reading">Информацию о событиях, участии и пространствах можно прочитать без лишней визуальной нагрузки.</p></div><div class="g-type-row"><div class="g-type-key"><b>Metadata</b><small>Involve Regular · 400</small></div><p class="g-type-text type-meta">23 ноября · Волгоград · Вход свободный</p></div></div></div>
+    <section class="g-section" id="type"><div class="g-section-head"><h2>03. Типографика лендингов</h2><p>H1–H2 по умолчанию — Unbounded Bold CAPS в фирменном синем (--volga-display-heading) на светлом фоне. H3–H4 — Involve Bold (--volga-heading). Для плотных админок и Mini App используется отдельная шкала на вкладке «Веб-интерфейсы».</p></div>
+      <div class="g-type"><div class="g-type-toolbar"><b>Редакционная шкала</b><button class="g-toggle" data-toggle-stage="type-stage" type="button" aria-pressed="false">Показать мобильные размеры</button></div><div class="g-type-stage" id="type-stage"><div class="g-type-row"><div class="g-type-key"><b>H1</b><small>Unbounded Bold · 700 · CAPS · --volga-display-heading</small></div><p class="g-type-text type-h type-h1">Пространство идей</p></div><div class="g-type-row"><div class="g-type-key"><b>H2</b><small>Unbounded Bold · 700 · CAPS · --volga-display-heading</small></div><p class="g-type-text type-h type-h2">Ближайшие события</p></div><div class="g-type-row"><div class="g-type-key"><b>H3</b><small>Involve Bold · 700 · обычный регистр</small></div><p class="g-type-text type-h type-h3">Открывай новое</p></div><div class="g-type-row"><div class="g-type-key"><b>H4</b><small>Involve Bold · 700 · обычный регистр</small></div><p class="g-type-text type-h type-h4">Творческие проекты</p></div><div class="g-type-row"><div class="g-type-key"><b>Lead</b><small>Involve Medium · 500</small></div><p class="g-type-text type-lead">Место, где идеи получают поддержку и становятся реальностью.</p></div><div class="g-type-row"><div class="g-type-key"><b>Body</b><small>Involve Regular · 400</small></div><p class="g-type-text type-body">Мы объединяем творческих людей и помогаем находить новые возможности для развития.</p></div><div class="g-type-row"><div class="g-type-key"><b>Reading</b><small>Involve Regular · 400</small></div><p class="g-type-text type-reading">Информацию о событиях, участии и пространствах можно прочитать без лишней визуальной нагрузки.</p></div><div class="g-type-row"><div class="g-type-key"><b>Metadata</b><small>Involve Regular · 400</small></div><p class="g-type-text type-meta">23 ноября · Волгоград · Вход свободный</p></div></div></div>
       <div class="g-weights"><div class="g-weight"><b>400 · Regular — обычный текст</b><span style="font-weight:400">Творчество объединяет</span></div><div class="g-weight"><b>500 · Medium — навигация и вводная</b><span style="font-weight:500">Творчество объединяет</span></div><div class="g-weight"><b>700 · Bold — заголовки и акценты</b><span style="font-weight:700">Творчество объединяет</span></div></div>
     </section>
     <section class="g-section" id="states"><div class="g-section-head"><h2>04. Цвета действий и ссылок</h2><p>Утверждённые цветовые пары состояний и ссылок в обеих темах.</p></div>
@@ -429,7 +431,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
     </section>
   </div>
 
-  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.4.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
+  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.5.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
 </main>
 <script>
 (function(){

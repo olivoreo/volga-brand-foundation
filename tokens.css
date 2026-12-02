@@ -1,10 +1,11 @@
-/* MAU Volga Brand Foundation — color and typography tokens, v2.4.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.5.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
   --volga-bg: #FCFDFF;
   --volga-surface: #FFFFFF;
   --volga-heading: #0B1634;
+  --volga-display-heading: #2954C7;
   --volga-text: #1E2537;
   --volga-text-secondary: #3D4C67;
   --volga-primary: #2954C7;
@@ -132,6 +133,7 @@
   --volga-bg: #0B1634;
   --volga-surface: #1E2537;
   --volga-heading: #FFFFFF;
+  --volga-display-heading: #81ABF5;
   --volga-text: #F2F5FC;
   --volga-text-secondary: #B2BFD3;
   --volga-primary: #81ABF5;
