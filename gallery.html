@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
-<title>МАУ «Волга» — Brand Foundation 2.5.0 · Палитра, типографика и веб-интерфейсы</title>
+<title>МАУ «Волга» — Brand Foundation 2.6.0 · Палитра, типографика и веб-интерфейсы</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -9,7 +9,7 @@
 @font-face{font-family:'Involve';src:local('Involve Bold'),url('https://cdn.jsdelivr.net/gh/StefanPeev/Involve@main/fonts/TTF/Involve-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 </style>
 <style id="brand-tokens">
-/* MAU Volga Brand Foundation — color and typography tokens, v2.5.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.6.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
@@ -22,6 +22,9 @@
   --volga-primary: #2954C7;
   --volga-primary-soft: #E3EFFF;
   --volga-divider: #E1E8F2;
+  --volga-input-border: #B2BFD3;
+  --volga-input-border-active: #81ABF5;
+  --volga-input-border-hover: var(--volga-input-border-active);
   --volga-control-border: #60728C;
   --volga-text-on-dark-muted: #B2BFD3;
   --volga-on-primary: #FFFFFF;
@@ -149,6 +152,9 @@
   --volga-primary: #81ABF5;
   --volga-primary-soft: #1D355F;
   --volga-divider: #3D4C67;
+  --volga-input-border: #3D4C67;
+  --volga-input-border-active: #81ABF5;
+  --volga-input-border-hover: var(--volga-input-border-active);
   --volga-filter-bg: color-mix(in srgb, var(--volga-primary-soft) 45%, var(--volga-surface));
   --volga-ai-border-gradient: linear-gradient(105deg, #7AB6FF 0%, #B8A9FF 50%, #5CE0B8 100%);
   --volga-control-border: #8CA0BC;
@@ -285,8 +291,8 @@ body{margin:0;background:var(--volga-bg);color:var(--volga-text);font-family:var
 .g-demo-composer{border:1px solid var(--volga-divider);border-radius:12px;background:var(--volga-bg);padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;transition:border-color .15s ease}
 .g-demo-composer:focus-within{border-color:var(--volga-primary)}
 .g-demo-composer input{flex:1;min-width:0;border:0;background:transparent;outline:none;color:var(--volga-text);font:400 var(--volga-ui-input)/var(--volga-ui-input-line) var(--volga-font-text)}
-.g-demo-standalone{border:1px solid var(--volga-control-border);border-radius:10px;background:transparent;padding:9px 12px;color:var(--volga-text);font:400 var(--volga-ui-input)/var(--volga-ui-input-line) var(--volga-font-text);width:100%}
-.g-demo-standalone:focus{outline:none;border-color:var(--volga-primary)}
+.g-demo-standalone{border:1px solid var(--volga-input-border);border-radius:8px;background:transparent;padding:9px 12px;color:var(--volga-text);font:400 var(--volga-ui-input)/var(--volga-ui-input-line) var(--volga-font-text);width:100%;transition:border-color .15s ease}
+.g-demo-standalone:hover,.g-demo-standalone:focus{outline:none;border-color:var(--volga-input-border-active)}
 .g-demo-bubble{padding:10px 12px;border-radius:12px;border:1px solid var(--volga-divider);background:var(--volga-bg);display:grid;gap:4px}
 .g-demo-bubble--out{border:1px solid transparent;background:linear-gradient(var(--volga-primary-soft),var(--volga-primary-soft)) padding-box,var(--volga-ai-border-gradient) border-box}
 .g-demo-bubble-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
@@ -312,7 +318,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
   <header class="g-top">
     <div>
       <span class="g-logo">ВОЛГА / BRAND</span>
-      <span class="g-id" style="margin-left:10px">v2.5.0</span>
+      <span class="g-id" style="margin-left:10px">v2.6.0</span>
     </div>
     <div class="g-head-controls">
       <div class="g-switch" role="tablist" aria-label="Раздел справочника">
@@ -393,7 +399,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
       </div>
     </section>
 
-    <section class="g-section"><div class="g-section-head"><h2>03. Поверхности, поля ввода и оверлеи</h2><p>Встроенные поля ввода внутри карточек используют <code>--volga-divider</code> в покое и <code>--volga-primary</code> в фокусе — без тёмных рамок и двойных обводок.</p></div>
+    <section class="g-section"><div class="g-section-head"><h2>03. Поверхности, поля ввода и оверлеи</h2><p>Скруглённые поля форм используют светло-серый контур <code>--volga-input-border</code> в покое и единый цвет <code>--volga-input-border-active</code> (<code>1px</code>) при наведении и фокусе — без утолщения и двойных обводок.</p></div>
       <div class="g-ui-grid">
         <div class="g-ui-card">
           <h3>Встроенное поле ответа (спокойная рамка)</h3>
@@ -431,7 +437,7 @@ html[data-theme="dark"] .g-pair.dark,html[data-theme="dark"] .g-surface.dark,htm
     </section>
   </div>
 
-  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.5.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
+  <footer class="g-foot">МАУ «Волга» · Brand Foundation 2.6.0 · Нормативны BRAND.md и tokens.css; стили справочника в проекты не переносятся.</footer>
 </main>
 <script>
 (function(){

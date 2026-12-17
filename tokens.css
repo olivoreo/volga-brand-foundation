@@ -1,4 +1,4 @@
-/* MAU Volga Brand Foundation — color and typography tokens, v2.5.0.
+/* MAU Volga Brand Foundation — color and typography tokens, v2.6.0.
    Source of truth: BRAND.md. No component styles or font files are included. */
 :root {
   /* Core palette */
@@ -11,6 +11,9 @@
   --volga-primary: #2954C7;
   --volga-primary-soft: #E3EFFF;
   --volga-divider: #E1E8F2;
+  --volga-input-border: #B2BFD3;
+  --volga-input-border-active: #81ABF5;
+  --volga-input-border-hover: var(--volga-input-border-active);
   --volga-filter-bg: color-mix(in srgb, var(--volga-primary-soft) 45%, var(--volga-surface));
   --volga-ai-border-gradient: linear-gradient(105deg, #6CA8FF 0%, #A18BFF 50%, #43CFAF 100%);
   --volga-control-border: #60728C;
@@ -139,6 +142,9 @@
   --volga-primary: #81ABF5;
   --volga-primary-soft: #1D355F;
   --volga-divider: #3D4C67;
+  --volga-input-border: #3D4C67;
+  --volga-input-border-active: #81ABF5;
+  --volga-input-border-hover: var(--volga-input-border-active);
   --volga-filter-bg: color-mix(in srgb, var(--volga-primary-soft) 45%, var(--volga-surface));
   --volga-ai-border-gradient: linear-gradient(105deg, #7AB6FF 0%, #B8A9FF 50%, #5CE0B8 100%);
   --volga-control-border: #8CA0BC;
